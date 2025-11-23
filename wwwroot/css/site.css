@@ -1,0 +1,41 @@
+/* Botón principal */
+.btn-primary {
+    background: #0066ff;
+    border-color: #0066ff;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 8px 16px;
+    transition: 0.2s ease;
+}
+
+    .btn-primary:hover {
+        background: #004ee0;
+        border-color: #004ee0;
+    }
+
+/* Botón de éxito */
+.btn-success {
+    background: #28a745;
+    border-color: #28a745;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 8px 16px;
+}
+
+    .btn-success:hover {
+        background: #218838;
+        border-color: #218838;
+    }
+
+/* Botón de eliminado */
+.btn-danger {
+    background: #ff4c4c;
+    border-color: #ff4c4c;
+    border-radius: 8px;
+    transition: 0.2s ease;
+}
+
+    .btn-danger:hover {
+        background: #d93636;
+        border-color: #d93636;
+    }
